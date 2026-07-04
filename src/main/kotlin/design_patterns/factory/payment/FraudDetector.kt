@@ -1,0 +1,3 @@
+package design_patterns.factory.payment
+
+interface FraudDetector
